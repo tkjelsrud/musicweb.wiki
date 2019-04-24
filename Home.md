@@ -1,6 +1,6 @@
-Welcome to the musicweb wiki!
+Web front for potential artistic page. Theme: Environmental focus.
 
-Web front for potential artistic page.
+Edge of childrens bed, sea = floor. Oil platform and some visible waste in the water. Dead whale. "The young will carry the burden", next generation
 
 Image to remix:
 https://www.flickr.com/photos/worldworldworld/5592231121/in/photolist-9wdJBY-9waDtX-9waHzg-7jomgP-m7hmb-zHmyyL-A1Kka6-btBwXL-A5esC8-zLj2Mx-SzaSY2-MUbSqm-rHvhzG-rpgA6z-rHuqfJ-qLPdkz-bswxxX-oaBBh6-4xCscM-aHdb5k
